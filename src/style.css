@@ -1,0 +1,69 @@
+* {
+    margin: 0px;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+}
+
+form {
+    border: 5px solid #551d9e;
+    border-radius: 10px;
+    padding: 20px;
+    display: grid;
+    gap: 10px;
+    width: 400px;
+}
+
+label {
+    display: grid;
+    gap: 5px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #dbdbdb;
+}
+
+form .form-control:last-child {
+    display: grid;
+    justify-content: center;
+    align-items: center ;
+    margin-top: 20px;
+}
+
+.check-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #551d9e;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.check-btn:hover {
+    background-color: #551d9edd;
+}
+
+.form-field:invalid {
+    border: 2px solid #d61b1b;
+    outline: none;
+}
+
+.form-field:valid {
+    border: 2px solid #27a517;
+    outline: none;
+}
+
+.required-asterisk {
+    color: #d61b1b;
+    font-weight: bold;
+}

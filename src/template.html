@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form validation</title>
+  </head>
+  <body>
+    <div class="container">
+      <form novalidate>
+        <div class="form-control">
+          <label for="email">
+            <span>Email<span class="required-asterisk">*</span></span>
+            <input type="text" type="email" id="email" required />
+            <span class="error"></span>
+          </label>
+        </div>
+        <div class="form-control">
+          <label for="country">
+            <span>Country<span class="required-asterisk">*</span></span>
+            <select name="country" id="country" required>
+              <option value="">Please select</option>
+              <option value="ch">Switzerland</option>
+              <option value="fr">France</option>
+              <option value="de">Germany</option>
+              <option value="nl">The Netherlands</option>
+            </select>
+            <span class="error"></span>
+          </label>
+        </div>
+        <div class="form-control">
+          <label for="postalCode">
+            <span>Postal Code<span class="required-asterisk">*</span></span>
+            <input type="text" name="postalCode" id="postalCode" required />
+            <span class="error"></span>
+          </label>
+        </div>
+        <div class="form-control">
+          <label for="password">
+            <span>Password<span class="required-asterisk">*</span></span>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              minlength="8"
+              required
+            />
+            <span class="error"></span>
+          </label>
+        </div>
+        <div class="form-control">
+          <label for="passwordConfirmation">
+            <span
+              >Password Confirmation<span class="required-asterisk"
+                >*</span
+              ></span
+            >
+            <input
+              type="password"
+              name="passwordConfirmation"
+              id="passwordConfirmation"
+              minlength="8"
+              required
+            />
+            <span class="error"></span>
+          </label>
+        </div>
+        <div class="form-control">
+          <button class="check-btn">Check validity</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
