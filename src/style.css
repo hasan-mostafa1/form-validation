@@ -53,12 +53,12 @@ form .form-control:last-child {
     background-color: #551d9edd;
 }
 
-.form-field:invalid {
+.visited-field:invalid {
     border: 2px solid #d61b1b;
     outline: none;
 }
 
-.form-field:valid {
+.visited-field:valid {
     border: 2px solid #27a517;
     outline: none;
 }
