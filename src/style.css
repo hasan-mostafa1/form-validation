@@ -75,3 +75,10 @@ form .form-control:last-child {
     border-radius: 10px;
     font-size: 14px;
 }
+
+.validation-result {
+    padding :10px;
+    color :#ffffff;
+    border-radius :10px;
+    margin-top:10px;
+}
