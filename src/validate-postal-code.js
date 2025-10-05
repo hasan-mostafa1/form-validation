@@ -22,18 +22,21 @@ function validatePostalCode() {
     ],
   };
 
-  if (country.value === "") {
+  if (country.validity.valueMissing) {
     showError("postalCode", "You must choose a country first!");
-    return;
+    return false;
   }
 
   const constraint = new RegExp(constraints[country.value][0], "");
   if (postalCode.value !== "" && !constraint.test(postalCode.value)) {
     showError("postalCode", constraints[country.value][1]);
-  } else if (postalCode.value === "") {
+    return false;
+  } else if (postalCode.validity.valueMissing) {
     showError("postalCode", "This field is required!");
+    return false;
   } else {
     showError("postalCode", "");
+    return true;
   }
 }
 

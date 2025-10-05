@@ -2,15 +2,17 @@ import { showError } from "./show-error";
 
 function validateEmail() {
   const email = document.querySelector("input[type=email]");
-  console.log("kkk");
+  email.classList.add("visited-field");
   if (email.validity.typeMismatch) {
     showError("email", "We are expecting an email address!");
-  } else if (email.value === "") {
+    return false;
+  } else if (email.validity.valueMissing) {
     showError("email", "This field is required!");
+    return false;
   } else {
     showError("email", "");
+    return true;
   }
-  email.classList.add("visited-field");
 }
 
 export { validateEmail };

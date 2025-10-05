@@ -2,12 +2,14 @@ import { showError } from "./show-error";
 
 function validateCountry() {
   const country = document.querySelector("select#country");
-  if (country.value === "") {
+  country.classList.add("visited-field");
+  if (country.validity.valueMissing) {
     showError("country", "This field is required!");
+    return false;
   } else {
     showError("country", "");
+    return true;
   }
-  country.classList.add("visited-field");
 }
 
 export { validateCountry };
